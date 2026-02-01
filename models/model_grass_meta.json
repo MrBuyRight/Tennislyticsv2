@@ -1,0 +1,101 @@
+{
+  "surface": "Grass",
+  "trained_at": "2026-01-31T23:29:36.248355+00:00",
+  "features": [
+    "elo_diff_surf",
+    "elo_diff_global",
+    "log_rank_diff",
+    "dominance_diff",
+    "clutch_diff",
+    "serve_form_diff",
+    "return_win_pct_diff",
+    "fatigue_minutes_30d_diff",
+    "first_serve_eff_diff",
+    "market_implied"
+  ],
+  "calibration": {
+    "calibration_method": "isotonic",
+    "train_rows": 2098,
+    "model_family": "calibrated_logistic_regression"
+  },
+  "test_metrics": {
+    "accuracy": 0.7299651567944251,
+    "favorite_accuracy": 0.47909407665505227,
+    "log_loss": 0.5753096954405741,
+    "brier": 0.1953109819802579,
+    "auc": 0.7754191504085274,
+    "rows": 574
+  },
+  "walk_forward": [
+    {
+      "accuracy": 0.6485507246376812,
+      "favorite_accuracy": 0.4782608695652174,
+      "log_loss": 0.5837439544050567,
+      "brier": 0.20204662121082806,
+      "auc": 0.7538857382902753,
+      "rows": 276,
+      "surface": "Grass",
+      "year": 2018
+    },
+    {
+      "accuracy": 0.6925925925925925,
+      "favorite_accuracy": 0.4740740740740741,
+      "log_loss": 0.5636957486069407,
+      "brier": 0.190965263044973,
+      "auc": 0.7795336076817558,
+      "rows": 270,
+      "surface": "Grass",
+      "year": 2019
+    },
+    {
+      "accuracy": 0.7238805970149254,
+      "favorite_accuracy": 0.47388059701492535,
+      "log_loss": 0.5577653704972363,
+      "brier": 0.18891795610600448,
+      "auc": 0.7839162396970372,
+      "rows": 268,
+      "surface": "Grass",
+      "year": 2021
+    },
+    {
+      "accuracy": 0.7023809523809523,
+      "favorite_accuracy": 0.5079365079365079,
+      "log_loss": 0.56716782811341,
+      "brier": 0.19568961340787683,
+      "auc": 0.7731796422272613,
+      "rows": 252,
+      "surface": "Grass",
+      "year": 2022
+    },
+    {
+      "accuracy": 0.6830985915492958,
+      "favorite_accuracy": 0.46830985915492956,
+      "log_loss": 0.5754027802707521,
+      "brier": 0.20014131257936882,
+      "auc": 0.7521821067248561,
+      "rows": 284,
+      "surface": "Grass",
+      "year": 2023
+    },
+    {
+      "accuracy": 0.7194244604316546,
+      "favorite_accuracy": 0.4892086330935252,
+      "log_loss": 0.5422729968365924,
+      "brier": 0.18792077081644962,
+      "auc": 0.7797991822369443,
+      "rows": 278,
+      "surface": "Grass",
+      "year": 2024
+    },
+    {
+      "accuracy": 0.7364864864864865,
+      "favorite_accuracy": 0.46959459459459457,
+      "log_loss": 0.5985920965307131,
+      "brier": 0.19985037674090608,
+      "auc": 0.7741508400292183,
+      "rows": 296,
+      "surface": "Grass",
+      "year": 2025
+    }
+  ]
+}

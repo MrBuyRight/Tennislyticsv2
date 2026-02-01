@@ -1,0 +1,131 @@
+{
+  "surface": "Clay",
+  "trained_at": "2026-01-31T23:29:35.379349+00:00",
+  "features": [
+    "elo_diff_surf",
+    "elo_diff_global",
+    "log_rank_diff",
+    "dominance_diff",
+    "clutch_diff",
+    "serve_form_diff",
+    "return_win_pct_diff",
+    "fatigue_minutes_30d_diff",
+    "first_serve_eff_diff",
+    "market_implied"
+  ],
+  "calibration": {
+    "calibration_method": "isotonic",
+    "train_rows": 4706,
+    "model_family": "calibrated_logistic_regression"
+  },
+  "test_metrics": {
+    "accuracy": 0.6830188679245283,
+    "favorite_accuracy": 0.5026415094339622,
+    "log_loss": 0.6005215938703291,
+    "brier": 0.20462347268023687,
+    "auc": 0.7466370931361158,
+    "rows": 1325
+  },
+  "walk_forward": [
+    {
+      "accuracy": 0.6636363636363637,
+      "favorite_accuracy": 0.48363636363636364,
+      "log_loss": 0.6133873329448482,
+      "brier": 0.21068610929311066,
+      "auc": 0.7409586776859505,
+      "rows": 550,
+      "surface": "Clay",
+      "year": 2016
+    },
+    {
+      "accuracy": 0.6981481481481482,
+      "favorite_accuracy": 0.5,
+      "log_loss": 0.580158142472097,
+      "brier": 0.19739668199241958,
+      "auc": 0.7646364883401922,
+      "rows": 540,
+      "surface": "Clay",
+      "year": 2017
+    },
+    {
+      "accuracy": 0.6284722222222222,
+      "favorite_accuracy": 0.5034722222222222,
+      "log_loss": 0.6747647897023668,
+      "brier": 0.2362514329594339,
+      "auc": 0.6666666666666666,
+      "rows": 576,
+      "surface": "Clay",
+      "year": 2018
+    },
+    {
+      "accuracy": 0.6452282157676349,
+      "favorite_accuracy": 0.46887966804979253,
+      "log_loss": 0.5854532025343607,
+      "brier": 0.20544619405003373,
+      "auc": 0.7330021866014704,
+      "rows": 482,
+      "surface": "Clay",
+      "year": 2019
+    },
+    {
+      "accuracy": 0.625,
+      "favorite_accuracy": 0.484375,
+      "log_loss": 0.6327971873166589,
+      "brier": 0.22292248083991725,
+      "auc": 0.693206787109375,
+      "rows": 256,
+      "surface": "Clay",
+      "year": 2020
+    },
+    {
+      "accuracy": 0.6642066420664207,
+      "favorite_accuracy": 0.5166051660516605,
+      "log_loss": 0.6226268512869281,
+      "brier": 0.21695169104941217,
+      "auc": 0.7168134965482496,
+      "rows": 542,
+      "surface": "Clay",
+      "year": 2021
+    },
+    {
+      "accuracy": 0.7049808429118773,
+      "favorite_accuracy": 0.4904214559386973,
+      "log_loss": 0.5755719211661657,
+      "brier": 0.19739898286854143,
+      "auc": 0.763244814374422,
+      "rows": 522,
+      "surface": "Clay",
+      "year": 2022
+    },
+    {
+      "accuracy": 0.6928327645051194,
+      "favorite_accuracy": 0.48293515358361777,
+      "log_loss": 0.5756483362384222,
+      "brier": 0.19610752619189337,
+      "auc": 0.7648895153117683,
+      "rows": 586,
+      "surface": "Clay",
+      "year": 2023
+    },
+    {
+      "accuracy": 0.6818181818181818,
+      "favorite_accuracy": 0.48863636363636365,
+      "log_loss": 0.6075746394139251,
+      "brier": 0.20574769729711007,
+      "auc": 0.7444763029178614,
+      "rows": 616,
+      "surface": "Clay",
+      "year": 2024
+    },
+    {
+      "accuracy": 0.685472496473907,
+      "favorite_accuracy": 0.5148095909732017,
+      "log_loss": 0.5923287197921866,
+      "brier": 0.2036378115790638,
+      "auc": 0.7484960611124374,
+      "rows": 709,
+      "surface": "Clay",
+      "year": 2025
+    }
+  ]
+}

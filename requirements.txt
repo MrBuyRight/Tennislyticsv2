@@ -1,0 +1,6 @@
+pandas
+rapidfuzz
+sqlalchemy
+numpy
+scikit-learn
+requests

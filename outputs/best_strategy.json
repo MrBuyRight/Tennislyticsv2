@@ -1,0 +1,17 @@
+{
+  "strategy": "edge",
+  "params": {
+    "min_odds": 1.4,
+    "max_odds": 4.0,
+    "min_edge": 0.01,
+    "min_prob": 0.5,
+    "max_edge_rank": 0.3,
+    "no_bet_edge": 0.06,
+    "min_bets": 15
+  },
+  "walk_forward": {
+    "avg_roi": 3.5125993058386813,
+    "median_roi": 3.4379074316981333,
+    "consistency": 0.6
+  }
+}
